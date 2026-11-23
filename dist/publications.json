@@ -1,7 +1,7 @@
 {
   "source": "Google Scholar",
   "mode": "scholar",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "author_id": "lw6LYlgAAAAJ",
   "articles": [
     {
@@ -10,7 +10,7 @@
       "publication": "Digital Signal Processing 126, 103514, 2022",
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:TQgYirikUcIC",
-      "citations": 1497
+      "citations": 1509
     },
     {
       "title": "Data driven approach for eye disease classification with machine learning",
@@ -34,7 +34,7 @@
       "publication": "Applied Sciences 14 (3), 1015, 2024",
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:RYcK_YlVTxYC",
-      "citations": 78
+      "citations": 79
     },
     {
       "title": "Lightweight deep learning model for detection of copy-move image forgery with post-processed attacks",
@@ -42,7 +42,7 @@
       "publication": "2021 IEEE 19th world symposium on applied machine intelligence and …, 2021",
       "year": "2021",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:hFOr9nPyWt4C",
-      "citations": 68
+      "citations": 69
     },
     {
       "title": "SecureCam: Selective Detection and Encryption enabled Application for Dynamic Camera Surveillance Videos",
@@ -194,7 +194,7 @@
       "publication": "IEEE Access 8, 153413-153424, 2020",
       "year": "2020",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:R3hNpaxXUhUC",
-      "citations": 20
+      "citations": 21
     },
     {
       "title": "SLEPX: An efficient lightweight cipher for visual protection of scalable HEVC extension",
@@ -237,6 +237,14 @@
       "citations": 16
     },
     {
+      "title": "Malware Detection and AI Integration: A Systematic Review of Current Trends and Future Directions",
+      "authors": "I Raza, M. M., Umair, M., Choudhry, I. A., Qasim, M., Naseem, M. T., Asghar ...",
+      "publication": "Computer Modeling in Engineering & Sciences, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:l7t_Zn2s7bgC",
+      "citations": 15
+    },
+    {
       "title": "Pixel tampering detection in encrypted surveillance videos on resource-constrained devices",
       "authors": "I Aribilola, B Lee, MN Asghar",
       "publication": "Internet of Things 25, 101058, 2024",
@@ -253,12 +261,12 @@
       "citations": 15
     },
     {
-      "title": "Malware Detection and AI Integration: A Systematic Review of Current Trends and Future Directions",
-      "authors": "I Raza, M. M., Umair, M., Choudhry, I. A., Qasim, M., Naseem, M. T., Asghar ...",
-      "publication": "Computer Modeling in Engineering & Sciences, 2026",
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:l7t_Zn2s7bgC",
-      "citations": 14
+      "title": "Pixdoor: A pixel-space backdoor attack on deep learning models",
+      "authors": "I Arshad, MN Asghar, Y Qiao, B Lee, Y Ye",
+      "publication": "2021 29th European Signal Processing Conference (EUSIPCO), 681-685, 2021",
+      "year": "2021",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:ULOm3_A8WrAC",
+      "citations": 12
     },
     {
       "title": "Efficient selective encryption with H. 264/SVC CABAC bin-strings",
@@ -275,14 +283,6 @@
       "year": "2012",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:u5HHmVD_uO8C",
       "citations": 12
-    },
-    {
-      "title": "Pixdoor: A pixel-space backdoor attack on deep learning models",
-      "authors": "I Arshad, MN Asghar, Y Qiao, B Lee, Y Ye",
-      "publication": "2021 29th European Signal Processing Conference (EUSIPCO), 681-685, 2021",
-      "year": "2021",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:ULOm3_A8WrAC",
-      "citations": 11
     },
     {
       "title": "Unlocking Trust: Advancing Activity Recognition in Video Processing",
@@ -349,20 +349,20 @@
       "citations": 9
     },
     {
+      "title": "From prediction to sustainability: AI for smart energy management in wastewater treatment plants",
+      "authors": "SH Alsamhi, A Hawbani, MAA Al-Qaness, N O’brolchain, L Zhao, ...",
+      "publication": "Scientific Reports 15 (1), 44598, 2025",
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:UxriW0iASnsC",
+      "citations": 8
+    },
+    {
       "title": "Deep learning based human detection in privacy-preserved surveillance videos",
       "authors": "MJ Yousuf, N Kanwal, MS Ansari, MN Asghar, BHY Lee",
       "publication": "35th International BCS Human-Computer Interaction Conference, 1-7, 2022",
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:e5wmG9Sq2KIC",
       "citations": 8
-    },
-    {
-      "title": "From prediction to sustainability: AI for smart energy management in wastewater treatment plants",
-      "authors": "SH Alsamhi, A Hawbani, MAA Al-Qaness, N O’brolchain, L Zhao, ...",
-      "publication": "Scientific Reports 15 (1), 44598, 2025",
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:UxriW0iASnsC",
-      "citations": 7
     },
     {
       "title": "End-to-end emotion recognition using peripheral physiological signals",
@@ -509,6 +509,14 @@
       "citations": 4
     },
     {
+      "title": "Evolutionary Feature Engineering Meets AutoML: A Feature-Efficient Framework for Malware Detection",
+      "authors": "MM Raza, IA Choudhry, M Umair, M Qasim, N Mazhar, MN Asghar",
+      "publication": "IEEE Access, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:vRqMK49ujn8C",
+      "citations": 3
+    },
+    {
       "title": "Pursuit of Digital Innovation in Psychiatric Data Handling Practices in Ireland: Comprehensive Case Study",
       "authors": "Z Rana, B John, G Amna, A Mamoona Naveed",
       "publication": "JMIR Human Factors 12, 2025",
@@ -555,14 +563,6 @@
       "year": "2018",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:_Qo2XoVZTnwC",
       "citations": 3
-    },
-    {
-      "title": "Evolutionary Feature Engineering Meets AutoML: A Feature-Efficient Framework for Malware Detection",
-      "authors": "MM Raza, IA Choudhry, M Umair, M Qasim, N Mazhar, MN Asghar",
-      "publication": "IEEE Access, 2026",
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:vRqMK49ujn8C",
-      "citations": 2
     },
     {
       "title": "Toward ethical cybersecurity: AI-chatbot integration with SIEM technology for user consent management",
@@ -618,6 +618,14 @@
       "publication": "TechRxiv 2026 (0116), 2026",
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:OU6Ihb5iCvQC",
+      "citations": 1
+    },
+    {
+      "title": "Adaptive Cyber-defence: A Reinforcement Learning-based Response to the Evolving Cyber-attacks in Network Security",
+      "authors": "MN Abbas, MN Asghar",
+      "publication": "2025 Cyber Research Conference-Ireland (Cyber-RCI), 1-8, 2025",
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:738O_yMBCRsC",
       "citations": 1
     },
     {
@@ -706,14 +714,6 @@
       "publication": "2025 Cyber Research Conference-Ireland (Cyber-RCI), 1-7, 2025",
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:K3LRdlH-MEoC",
-      "citations": null
-    },
-    {
-      "title": "Adaptive Cyber-defence: A Reinforcement Learning-based Response to the Evolving Cyber-attacks in Network Security",
-      "authors": "MN Abbas, MN Asghar",
-      "publication": "2025 Cyber Research Conference-Ireland (Cyber-RCI), 1-8, 2025",
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:738O_yMBCRsC",
       "citations": null
     },
     {
