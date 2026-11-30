@@ -1,7 +1,7 @@
 {
   "source": "Google Scholar",
   "mode": "scholar",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "author_id": "lw6LYlgAAAAJ",
   "articles": [
     {
@@ -10,7 +10,7 @@
       "publication": "Digital Signal Processing 126, 103514, 2022",
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:TQgYirikUcIC",
-      "citations": 1509
+      "citations": 1518
     },
     {
       "title": "Data driven approach for eye disease classification with machine learning",
@@ -34,7 +34,7 @@
       "publication": "Applied Sciences 14 (3), 1015, 2024",
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:RYcK_YlVTxYC",
-      "citations": 79
+      "citations": 82
     },
     {
       "title": "Lightweight deep learning model for detection of copy-move image forgery with post-processed attacks",
@@ -42,7 +42,7 @@
       "publication": "2021 IEEE 19th world symposium on applied machine intelligence and …, 2021",
       "year": "2021",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:hFOr9nPyWt4C",
-      "citations": 69
+      "citations": 70
     },
     {
       "title": "SecureCam: Selective Detection and Encryption enabled Application for Dynamic Camera Surveillance Videos",
@@ -221,6 +221,14 @@
       "citations": 17
     },
     {
+      "title": "Malware Detection and AI Integration: A Systematic Review of Current Trends and Future Directions",
+      "authors": "I Raza, M. M., Umair, M., Choudhry, I. A., Qasim, M., Naseem, M. T., Asghar ...",
+      "publication": "Computer Modeling in Engineering & Sciences, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:l7t_Zn2s7bgC",
+      "citations": 16
+    },
+    {
       "title": "Survey on Video Security: Examining Threats, Challenges, and Future Trends",
       "authors": "A Asghar, A Shifa, MN Asghar",
       "publication": "Computers, Materials & Continua 80 (3), 3591-3635, 2024",
@@ -235,14 +243,6 @@
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:2osOgNQ5qMEC",
       "citations": 16
-    },
-    {
-      "title": "Malware Detection and AI Integration: A Systematic Review of Current Trends and Future Directions",
-      "authors": "I Raza, M. M., Umair, M., Choudhry, I. A., Qasim, M., Naseem, M. T., Asghar ...",
-      "publication": "Computer Modeling in Engineering & Sciences, 2026",
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:l7t_Zn2s7bgC",
-      "citations": 15
     },
     {
       "title": "Pixel tampering detection in encrypted surveillance videos on resource-constrained devices",
@@ -365,6 +365,14 @@
       "citations": 8
     },
     {
+      "title": "Real-time, content-based communication load reduction in the internet of multimedia things",
+      "authors": "I Tanseer, N Kanwal, MN Asghar, A Iqbal, F Tanseer, M Fleury",
+      "publication": "Applied Sciences 10 (3), 1152, 2020",
+      "year": "2020",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:eQOLeE2rZwMC",
+      "citations": 8
+    },
+    {
       "title": "End-to-end emotion recognition using peripheral physiological signals",
       "authors": "M Pidgeon, N Kanwal, N Murray, M Asghar",
       "publication": "35th International BCS Human-Computer Interaction Conference, 1-10, 2022",
@@ -378,14 +386,6 @@
       "publication": "2021 International Conference on Electrical, Computer and Energy …, 2021",
       "year": "2021",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:IjCSPb-OGe4C",
-      "citations": 7
-    },
-    {
-      "title": "Real-time, content-based communication load reduction in the internet of multimedia things",
-      "authors": "I Tanseer, N Kanwal, MN Asghar, A Iqbal, F Tanseer, M Fleury",
-      "publication": "Applied Sciences 10 (3), 1152, 2020",
-      "year": "2020",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:eQOLeE2rZwMC",
       "citations": 7
     },
     {
@@ -581,6 +581,14 @@
       "citations": 2
     },
     {
+      "title": "Ai-empowered climateclean: Wastewater-to-energy solutions for a resilient and sustainable future",
+      "authors": "SH Alsamhi, A Hawbani, NJ Rowan, MN Asghar, N O'Brolchain, E Clifford",
+      "publication": "2025 4th International Conference on Computing and Information Technology …, 2025",
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:b0M2c_1WBrUC",
+      "citations": 2
+    },
+    {
       "title": "GDPR-compliant Video Search and Retrieval System for Surveillance Data",
       "authors": "A Shifa, R Kennedy, MN Asghar",
       "publication": "Proceedings of the 19th International Conference on Availability …, 2024",
@@ -603,6 +611,14 @@
       "year": "2016",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:L8Ckcad2t8MC",
       "citations": 2
+    },
+    {
+      "title": "Adversarial collapse to robust recovery: assessing the impact of robustness and adversarial retraining on Android malware detection",
+      "authors": "M Qasim, MA Aziz, M Umair, N Mazhar, MM Raza, MN Asghar",
+      "publication": "Journal of Cyber Security Technology 10 (1), 2703065, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:4fKUyHm3Qg0C",
+      "citations": 1
     },
     {
       "title": "Irish-accented english audio-visual deepfake datasets with deep packet inspection-inspired media integrity validation",
@@ -629,11 +645,11 @@
       "citations": 1
     },
     {
-      "title": "Ai-empowered climateclean: Wastewater-to-energy solutions for a resilient and sustainable future",
-      "authors": "SH Alsamhi, A Hawbani, NJ Rowan, MN Asghar, N O'Brolchain, E Clifford",
-      "publication": "2025 4th International Conference on Computing and Information Technology …, 2025",
+      "title": "Lightweight, Privacy-compliant Motion Detection System for Constrained Devices",
+      "authors": "AT Shaju, A Shifa, MN Asghar",
+      "publication": "2025 35th Irish Signals and Systems Conference (ISSC), 1-6, 2025",
       "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:b0M2c_1WBrUC",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:dshw04ExmUIC",
       "citations": 1
     },
     {
@@ -677,11 +693,11 @@
       "citations": 1
     },
     {
-      "title": "Adversarial collapse to robust recovery: assessing the impact of robustness and adversarial retraining on Android malware detection",
-      "authors": "M Qasim, MA Aziz, M Umair, N Mazhar, MM Raza, MN Asghar",
-      "publication": "Journal of Cyber Security Technology 10 (1), 2703065, 2026",
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:4fKUyHm3Qg0C",
+      "title": "HY-MAGE-X: A hybrid MITRE-aligned graph learning for fileless malware detection with explainable threat attribution",
+      "authors": "DZ Syeda, MN Asghar",
+      "publication": "Journal of Information Security and Applications 104, 104716, 2027",
+      "year": "2027",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:D_sINldO8mEC",
       "citations": null
     },
     {
@@ -706,6 +722,22 @@
       "publication": "Applied Sciences 16 (16), 8223, 2026",
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:5Ul4iDaHHb8C",
+      "citations": null
+    },
+    {
+      "title": "A Hybrid Secure File-Sharing Platform with Client-Side Encryption, IPFS, and Hyperledger Fabric Auditability",
+      "authors": "M Bunciuc, RZA Shahid, MN Asghar",
+      "publication": "2026 36th Irish Signals and Systems Conference (ISSC), 1-6, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:eJXPG6dFmWUC",
+      "citations": null
+    },
+    {
+      "title": "Behavioural Malware Classification Using Sandbox Execution Reports: Feature Extraction, Risk Scoring, and Interactive Visualisation",
+      "authors": "A Costello, DZ Syeda, MN Asghar",
+      "publication": "2026 36th Irish Signals and Systems Conference (ISSC), 1-6, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:VOx2b1Wkg3QC",
       "citations": null
     },
     {
@@ -765,14 +797,6 @@
       "citations": null
     },
     {
-      "title": "Lightweight, Privacy-compliant Motion Detection System for Constrained Devices",
-      "authors": "AT Shaju, A Shifa, MN Asghar",
-      "publication": "2025 35th Irish Signals and Systems Conference (ISSC), 1-6, 2025",
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:dshw04ExmUIC",
-      "citations": null
-    },
-    {
       "title": "PURSUIT OF DIGITAL INNOVATION IN PSYCHIATRIC DATA-HANDLING PRACTICES IN IRELAND: A COMPREHENSIVE CASE STUDY (PREPRINT)",
       "authors": "R ZEESHAN, J BOGUE, A GILL, MN ASGHAR",
       "publication": "JMIR, 2024",
@@ -785,7 +809,7 @@
       "authors": "R Amjadifard, P Amrit, S Anbalagan, GF Angelis, V Aranda, A Arefi, ...",
       "publication": "IEEE Transactions on Consumer Electronics 69 (4), 2023",
       "year": "2023",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:70eg2SAEIzsC",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&cstart=100&pagesize=100&citation_for_view=lw6LYlgAAAAJ:70eg2SAEIzsC",
       "citations": null
     },
     {
@@ -793,7 +817,7 @@
       "authors": "I Aribilola, MN Asghar, B Lee",
       "publication": "arXiv preprint arXiv:2210.14622, 2022",
       "year": "2022",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:iH-uZ7U-co4C",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&cstart=100&pagesize=100&citation_for_view=lw6LYlgAAAAJ:iH-uZ7U-co4C",
       "citations": null
     },
     {
@@ -801,7 +825,7 @@
       "authors": "K Trzcinski, MN Asghar, A Phelan, A Servat, N Kanwal, MS Ansari, ...",
       "publication": "Proceedings of International Conference on Information Technology and …, 2022",
       "year": "2022",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:zA6iFVUQeVQC",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&cstart=100&pagesize=100&citation_for_view=lw6LYlgAAAAJ:zA6iFVUQeVQC",
       "citations": null
     },
     {
