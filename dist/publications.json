@@ -1,7 +1,7 @@
 {
   "source": "Google Scholar",
   "mode": "scholar",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "author_id": "lw6LYlgAAAAJ",
   "articles": [
     {
@@ -10,7 +10,7 @@
       "publication": "Digital Signal Processing 126, 103514, 2022",
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:TQgYirikUcIC",
-      "citations": 1518
+      "citations": 1522
     },
     {
       "title": "Data driven approach for eye disease classification with machine learning",
@@ -114,7 +114,7 @@
       "publication": "2010 Second International Conference on Communication Software and Networks …, 2010",
       "year": "2010",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:_FxGoFyzp5QC",
-      "citations": 37
+      "citations": 38
     },
     {
       "title": "Multimedia security perspectives in IoT",
@@ -309,6 +309,14 @@
       "citations": 10
     },
     {
+      "title": "From prediction to sustainability: AI for smart energy management in wastewater treatment plants",
+      "authors": "SH Alsamhi, A Hawbani, MAA Al-Qaness, N O’brolchain, L Zhao, ...",
+      "publication": "Scientific Reports 15 (1), 44598, 2025",
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:UxriW0iASnsC",
+      "citations": 9
+    },
+    {
       "title": "Möbius transformation and permutation based S-box to enhance IOT multimedia security",
       "authors": "I Aribilola, B Lee, MN Asghar",
       "publication": "IEEE Access 12, 140792-140808, 2024",
@@ -347,14 +355,6 @@
       "year": "2017",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:Tyk-4Ss8FVUC",
       "citations": 9
-    },
-    {
-      "title": "From prediction to sustainability: AI for smart energy management in wastewater treatment plants",
-      "authors": "SH Alsamhi, A Hawbani, MAA Al-Qaness, N O’brolchain, L Zhao, ...",
-      "publication": "Scientific Reports 15 (1), 44598, 2025",
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:UxriW0iASnsC",
-      "citations": 8
     },
     {
       "title": "Deep learning based human detection in privacy-preserved surveillance videos",
@@ -621,6 +621,14 @@
       "citations": 1
     },
     {
+      "title": "Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Media Forensics",
+      "authors": "T Kumar, R Vavekanand, M Javed, S Kumari, SH Bhutto, E Curry, ...",
+      "publication": "Algorithms 19 (11), 942, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:fQNAKQ3IYiAC",
+      "citations": 1
+    },
+    {
       "title": "Irish-accented english audio-visual deepfake datasets with deep packet inspection-inspired media integrity validation",
       "authors": "T Kumar, M Umair, S Leavy, P Eustace, E Curry, MN Asghar",
       "publication": "Scientific Data, 2026",
@@ -669,9 +677,9 @@
       "citations": 1
     },
     {
-      "title": "Intelligent video encoder selection system for smart devices",
-      "authors": "MA Ejaz",
-      "publication": "Pakistan Journal of Science 70 (2), 2018",
+      "title": "INTELLIGENT VIDEO ENCODER SELECTION SYSTEM FOR SMART DEVICES.",
+      "authors": "MA Ejaz, MN Asghar, A Ahmed, S Munawar, MS Javed, S Abdullah",
+      "publication": "Pakistan Journal of Science 70 (2), 177, 2018",
       "year": "2018",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:YOwf2qJgpHMC",
       "citations": 1
@@ -698,14 +706,6 @@
       "publication": "Journal of Information Security and Applications 104, 104716, 2027",
       "year": "2027",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:D_sINldO8mEC",
-      "citations": null
-    },
-    {
-      "title": "Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Media Forensics",
-      "authors": "T Kumar, R Vavekanand, M Javed, S Kumari, SH Bhutto, E Curry, ...",
-      "publication": "Algorithms 19 (11), 942, 2026",
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:fQNAKQ3IYiAC",
       "citations": null
     },
     {
