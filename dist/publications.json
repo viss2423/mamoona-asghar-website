@@ -1,7 +1,7 @@
 {
   "source": "Google Scholar",
   "mode": "scholar",
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "author_id": "lw6LYlgAAAAJ",
   "articles": [
     {
@@ -10,7 +10,7 @@
       "publication": "Digital Signal Processing 126, 103514, 2022",
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:TQgYirikUcIC",
-      "citations": 1522
+      "citations": 1530
     },
     {
       "title": "Data driven approach for eye disease classification with machine learning",
@@ -18,7 +18,7 @@
       "publication": "Applied Sciences 9 (14), 2789, 2019",
       "year": "2019",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:LkGwnXOMwfcC",
-      "citations": 133
+      "citations": 132
     },
     {
       "title": "Visual surveillance within the EU general data protection regulation: A technology perspective",
@@ -26,7 +26,7 @@
       "publication": "IEEE Access 7, 111709-111726, 2019",
       "year": "2019",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:Se3iqnhoufwC",
-      "citations": 97
+      "citations": 96
     },
     {
       "title": "Dynamic Malware Classification and API Categorisation of Windows Portable Executable Files Using Machine Learning",
@@ -34,7 +34,7 @@
       "publication": "Applied Sciences 14 (3), 1015, 2024",
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:RYcK_YlVTxYC",
-      "citations": 82
+      "citations": 85
     },
     {
       "title": "Lightweight deep learning model for detection of copy-move image forgery with post-processed attacks",
@@ -74,7 +74,7 @@
       "publication": "IEEE Access 11, 2023",
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:GnPB-g6toBAC",
-      "citations": 48
+      "citations": 50
     },
     {
       "title": "Firenet-v2: Improved lightweight fire detection model for real-time iot applications",
@@ -85,20 +85,20 @@
       "citations": 43
     },
     {
+      "title": "Skin detection and lightweight encryption for privacy protection in real-time surveillance applications",
+      "authors": "A Shifa, MB Imtiaz, MN Asghar, M Fleury",
+      "publication": "Image and Vision Computing 94, 103859, 2020",
+      "year": "2020",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:-f6ydRqryjwC",
+      "citations": 42
+    },
+    {
       "title": "Joint crypto-stego scheme for enhanced image protection with nearest-centroid clustering",
       "authors": "A Shifa, MS Afgan, MN Asghar, M Fleury, I Memon, S Abdullah, ...",
       "publication": "IEEE Access 6, 16189-16206, 2018",
       "year": "2018",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:mB3voiENLucC",
       "citations": 42
-    },
-    {
-      "title": "Skin detection and lightweight encryption for privacy protection in real-time surveillance applications",
-      "authors": "A Shifa, MB Imtiaz, MN Asghar, M Fleury",
-      "publication": "Image and Vision Computing 94, 103859, 2020",
-      "year": "2020",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:-f6ydRqryjwC",
-      "citations": 41
     },
     {
       "title": "Lightweight cipher for H. 264 videos in the Internet of multimedia things with encryption space ratio diagnostics",
@@ -114,7 +114,7 @@
       "publication": "2010 Second International Conference on Communication Software and Networks …, 2010",
       "year": "2010",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:_FxGoFyzp5QC",
-      "citations": 38
+      "citations": 37
     },
     {
       "title": "Multimedia security perspectives in IoT",
@@ -453,6 +453,14 @@
       "citations": 5
     },
     {
+      "title": "FaceExpr: Personalized facial expression generation via attention-focused U-Net feature fusion in diffusion models",
+      "authors": "MS Afgan, B Liu, MN Asghar, W Khalid, K Zou, D Sheng",
+      "publication": "Information Fusion, 103431, 2025",
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:1sJd4Hv_s6UC",
+      "citations": 5
+    },
+    {
       "title": "AI-Driven Chatbot for Intrusion Detection in Edge Networks: Enhancing Cybersecurity with Ethical User Consent",
       "authors": "M Asif, A Manan, MN Asghar, M Umair",
       "publication": "IEEE Horizons of Information Technology and Engineering (HITE), Lahore …, 2024",
@@ -483,14 +491,6 @@
       "year": "2020",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:QIV2ME_5wuYC",
       "citations": 5
-    },
-    {
-      "title": "FaceExpr: Personalized facial expression generation via attention-focused U-Net feature fusion in diffusion models",
-      "authors": "MS Afgan, B Liu, MN Asghar, W Khalid, K Zou, D Sheng",
-      "publication": "Information Fusion, 103431, 2025",
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:1sJd4Hv_s6UC",
-      "citations": 4
     },
     {
       "title": "AFOM: Advanced flow of motion detection algorithm for dynamic camera videos",
@@ -621,7 +621,7 @@
       "citations": 1
     },
     {
-      "title": "Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Media Forensics",
+      "title": "Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Media Forensics.",
       "authors": "T Kumar, R Vavekanand, M Javed, S Kumari, SH Bhutto, E Curry, ...",
       "publication": "Algorithms 19 (11), 942, 2026",
       "year": "2026",
@@ -718,7 +718,7 @@
     },
     {
       "title": "Beyond Visual Cues: Impact Analysis of Multi-Duration PCAPs for Deepfake Video Detection Using Network Traffic",
-      "authors": "A Asim, M Umair, N Mazhar, MN Asghar",
+      "authors": "A Atif, U Muhammad, M Nauman, AM Naveed",
       "publication": "Applied Sciences 16 (16), 8223, 2026",
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:5Ul4iDaHHb8C",
