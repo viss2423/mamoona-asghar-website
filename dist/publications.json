@@ -1,7 +1,7 @@
 {
   "source": "Google Scholar",
   "mode": "scholar",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "author_id": "lw6LYlgAAAAJ",
   "articles": [
     {
@@ -10,7 +10,7 @@
       "publication": "Digital Signal Processing 126, 103514, 2022",
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:TQgYirikUcIC",
-      "citations": 1530
+      "citations": 1536
     },
     {
       "title": "Data driven approach for eye disease classification with machine learning",
@@ -26,7 +26,7 @@
       "publication": "IEEE Access 7, 111709-111726, 2019",
       "year": "2019",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:Se3iqnhoufwC",
-      "citations": 96
+      "citations": 97
     },
     {
       "title": "Dynamic Malware Classification and API Categorisation of Windows Portable Executable Files Using Machine Learning",
@@ -34,7 +34,7 @@
       "publication": "Applied Sciences 14 (3), 1015, 2024",
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:RYcK_YlVTxYC",
-      "citations": 85
+      "citations": 84
     },
     {
       "title": "Lightweight deep learning model for detection of copy-move image forgery with post-processed attacks",
@@ -66,7 +66,7 @@
       "publication": "Ieee Access 8, 177131-177155, 2020",
       "year": "2020",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:qjMakFHDy7sC",
-      "citations": 55
+      "citations": 56
     },
     {
       "title": "Real-time Event-driven Road Traffic Monitoring System using CCTV Video Analytics",
@@ -74,7 +74,7 @@
       "publication": "IEEE Access 11, 2023",
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:GnPB-g6toBAC",
-      "citations": 50
+      "citations": 51
     },
     {
       "title": "Firenet-v2: Improved lightweight fire detection model for real-time iot applications",
@@ -101,20 +101,20 @@
       "citations": 42
     },
     {
+      "title": "Limitation of silicon based computation and future prospects",
+      "authors": "S Hassan, M Asghar",
+      "publication": "2010 Second International Conference on Communication Software and Networks …, 2010",
+      "year": "2010",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:_FxGoFyzp5QC",
+      "citations": 39
+    },
+    {
       "title": "Lightweight cipher for H. 264 videos in the Internet of multimedia things with encryption space ratio diagnostics",
       "authors": "A Shifa, MN Asghar, S Noor, N Gohar, M Fleury",
       "publication": "Sensors 19 (5), 1228, 2019",
       "year": "2019",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:j3f4tGmQtD8C",
       "citations": 38
-    },
-    {
-      "title": "Limitation of silicon based computation and future prospects",
-      "authors": "S Hassan, M Asghar",
-      "publication": "2010 Second International Conference on Communication Software and Networks …, 2010",
-      "year": "2010",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:_FxGoFyzp5QC",
-      "citations": 37
     },
     {
       "title": "Multimedia security perspectives in IoT",
@@ -285,6 +285,14 @@
       "citations": 12
     },
     {
+      "title": "From prediction to sustainability: AI for smart energy management in wastewater treatment plants",
+      "authors": "SH Alsamhi, A Hawbani, MAA Al-Qaness, N O’brolchain, L Zhao, ...",
+      "publication": "Scientific Reports 15 (1), 44598, 2025",
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:UxriW0iASnsC",
+      "citations": 10
+    },
+    {
       "title": "Unlocking Trust: Advancing Activity Recognition in Video Processing",
       "authors": "MJ Yousuf, B Lee, MN Asghar, MS Ansari, N Kanwal",
       "publication": "IEEE Access, 2024",
@@ -307,14 +315,6 @@
       "year": "2020",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:mVmsd5A6BfQC",
       "citations": 10
-    },
-    {
-      "title": "From prediction to sustainability: AI for smart energy management in wastewater treatment plants",
-      "authors": "SH Alsamhi, A Hawbani, MAA Al-Qaness, N O’brolchain, L Zhao, ...",
-      "publication": "Scientific Reports 15 (1), 44598, 2025",
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:UxriW0iASnsC",
-      "citations": 9
     },
     {
       "title": "Möbius transformation and permutation based S-box to enhance IOT multimedia security",
@@ -621,7 +621,7 @@
       "citations": 1
     },
     {
-      "title": "Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Media Forensics.",
+      "title": "Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Media Forensics",
       "authors": "T Kumar, R Vavekanand, M Javed, S Kumari, SH Bhutto, E Curry, ...",
       "publication": "Algorithms 19 (11), 942, 2026",
       "year": "2026",
@@ -677,9 +677,9 @@
       "citations": 1
     },
     {
-      "title": "INTELLIGENT VIDEO ENCODER SELECTION SYSTEM FOR SMART DEVICES.",
-      "authors": "MA Ejaz, MN Asghar, A Ahmed, S Munawar, MS Javed, S Abdullah",
-      "publication": "Pakistan Journal of Science 70 (2), 177, 2018",
+      "title": "Intelligent video encoder selection system for smart devices",
+      "authors": "MA Ejaz",
+      "publication": "Pakistan Journal of Science 70 (2), 2018",
       "year": "2018",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:YOwf2qJgpHMC",
       "citations": 1
@@ -718,7 +718,7 @@
     },
     {
       "title": "Beyond Visual Cues: Impact Analysis of Multi-Duration PCAPs for Deepfake Video Detection Using Network Traffic",
-      "authors": "A Atif, U Muhammad, M Nauman, AM Naveed",
+      "authors": "A Asim, M Umair, N Mazhar, MN Asghar",
       "publication": "Applied Sciences 16 (16), 8223, 2026",
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:5Ul4iDaHHb8C",
