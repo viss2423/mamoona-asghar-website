@@ -1,7 +1,7 @@
 {
   "source": "Google Scholar",
   "mode": "scholar",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "author_id": "lw6LYlgAAAAJ",
   "articles": [
     {
@@ -10,7 +10,7 @@
       "publication": "Digital Signal Processing 126, 103514, 2022",
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:TQgYirikUcIC",
-      "citations": 1536
+      "citations": 1545
     },
     {
       "title": "Data driven approach for eye disease classification with machine learning",
@@ -34,7 +34,7 @@
       "publication": "Applied Sciences 14 (3), 1015, 2024",
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:RYcK_YlVTxYC",
-      "citations": 84
+      "citations": 85
     },
     {
       "title": "Lightweight deep learning model for detection of copy-move image forgery with post-processed attacks",
@@ -50,7 +50,7 @@
       "publication": "IEEE Transactions on Consumer Electronics, 2022",
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:TFP_iSt0sucC",
-      "citations": 64
+      "citations": 68
     },
     {
       "title": "An efficient security system for CABAC bin-strings of H. 264/SVC",
@@ -74,7 +74,7 @@
       "publication": "IEEE Access 11, 2023",
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:GnPB-g6toBAC",
-      "citations": 51
+      "citations": 52
     },
     {
       "title": "Firenet-v2: Improved lightweight fire detection model for real-time iot applications",
@@ -82,7 +82,7 @@
       "publication": "Procedia Computer Science 218, 2233-2242, 2023",
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:u-x6o8ySG0sC",
-      "citations": 43
+      "citations": 44
     },
     {
       "title": "Skin detection and lightweight encryption for privacy protection in real-time surveillance applications",
@@ -101,6 +101,14 @@
       "citations": 42
     },
     {
+      "title": "Lightweight cipher for H. 264 videos in the Internet of multimedia things with encryption space ratio diagnostics",
+      "authors": "A Shifa, MN Asghar, S Noor, N Gohar, M Fleury",
+      "publication": "Sensors 19 (5), 1228, 2019",
+      "year": "2019",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:j3f4tGmQtD8C",
+      "citations": 39
+    },
+    {
       "title": "Limitation of silicon based computation and future prospects",
       "authors": "S Hassan, M Asghar",
       "publication": "2010 Second International Conference on Communication Software and Networks …, 2010",
@@ -109,20 +117,12 @@
       "citations": 39
     },
     {
-      "title": "Lightweight cipher for H. 264 videos in the Internet of multimedia things with encryption space ratio diagnostics",
-      "authors": "A Shifa, MN Asghar, S Noor, N Gohar, M Fleury",
-      "publication": "Sensors 19 (5), 1228, 2019",
-      "year": "2019",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:j3f4tGmQtD8C",
-      "citations": 38
-    },
-    {
       "title": "Multimedia security perspectives in IoT",
       "authors": "A Shifa, MN Asghar, M Fleury",
       "publication": "2016 sixth international conference on innovative computing technology …, 2016",
       "year": "2016",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:kNdYIx-mwKoC",
-      "citations": 33
+      "citations": 34
     },
     {
       "title": "Confidentiality of a selectively encrypted H. 264 coded video bit-stream",
@@ -205,6 +205,14 @@
       "citations": 18
     },
     {
+      "title": "Survey on Video Security: Examining Threats, Challenges, and Future Trends",
+      "authors": "A Asghar, A Shifa, MN Asghar",
+      "publication": "Computers, Materials & Continua 80 (3), 3591-3635, 2024",
+      "year": "2024",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:pqnbT2bcN3wC",
+      "citations": 17
+    },
+    {
       "title": "Privacy preserved video summarization of road traffic events for IoT smart cities",
       "authors": "M Tahir, Y Qiao, N Kanwal, B Lee, MN Asghar",
       "publication": "Cryptography 7 (1), 7, 2023",
@@ -226,14 +234,6 @@
       "publication": "Computer Modeling in Engineering & Sciences, 2026",
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:l7t_Zn2s7bgC",
-      "citations": 16
-    },
-    {
-      "title": "Survey on Video Security: Examining Threats, Challenges, and Future Trends",
-      "authors": "A Asghar, A Shifa, MN Asghar",
-      "publication": "Computers, Materials & Continua 80 (3), 3591-3635, 2024",
-      "year": "2024",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:pqnbT2bcN3wC",
       "citations": 16
     },
     {
@@ -301,6 +301,14 @@
       "citations": 10
     },
     {
+      "title": "Email Phishing Attack Detection using Recurrent and Feed-forward Neural Networks",
+      "authors": "R Lobo, MN Abbas, M Naveed Asghar",
+      "publication": "CRCI-2023, IEEE Cyber Research Conference, Letterkenny, Co. Galway, Ireland, 2023",
+      "year": "2023",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:NaGl4SEjCO4C",
+      "citations": 10
+    },
+    {
       "title": "Network-Coding-Enabled and QoS-Aware Message Delivery for Wireless Sensor Networks",
       "authors": "S Abdullah, MN Asghar, M Fleury, Z Mushtaq",
       "publication": "Wireless Personal Communications, 2023",
@@ -322,14 +330,6 @@
       "publication": "IEEE Access 12, 140792-140808, 2024",
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:SeFeTyx0c_EC",
-      "citations": 9
-    },
-    {
-      "title": "Email Phishing Attack Detection using Recurrent and Feed-forward Neural Networks",
-      "authors": "R Lobo, MN Abbas, M Naveed Asghar",
-      "publication": "CRCI-2023, IEEE Cyber Research Conference, Letterkenny, Co. Galway, Ireland, 2023",
-      "year": "2023",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:NaGl4SEjCO4C",
       "citations": 9
     },
     {
@@ -493,6 +493,14 @@
       "citations": 5
     },
     {
+      "title": "Evolutionary Feature Engineering Meets AutoML: A Feature-Efficient Framework for Malware Detection",
+      "authors": "MM Raza, IA Choudhry, M Umair, M Qasim, N Mazhar, MN Asghar",
+      "publication": "IEEE Access, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:vRqMK49ujn8C",
+      "citations": 4
+    },
+    {
       "title": "AFOM: Advanced flow of motion detection algorithm for dynamic camera videos",
       "authors": "I Aribilola, MN Asghar, N Kanwal, MS Ansari, B Lee",
       "publication": "2022 33rd Irish Signals and Systems Conference (ISSC), 1-6, 2022",
@@ -507,14 +515,6 @@
       "year": "2018",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:7PzlFSSx8tAC",
       "citations": 4
-    },
-    {
-      "title": "Evolutionary Feature Engineering Meets AutoML: A Feature-Efficient Framework for Malware Detection",
-      "authors": "MM Raza, IA Choudhry, M Umair, M Qasim, N Mazhar, MN Asghar",
-      "publication": "IEEE Access, 2026",
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:vRqMK49ujn8C",
-      "citations": 3
     },
     {
       "title": "Pursuit of Digital Innovation in Psychiatric Data Handling Practices in Ireland: Comprehensive Case Study",
@@ -565,6 +565,14 @@
       "citations": 3
     },
     {
+      "title": "Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Media Forensics",
+      "authors": "T Kumar, R Vavekanand, M Javed, S Kumari, SH Bhutto, E Curry, ...",
+      "publication": "Algorithms 19 (11), 942, 2026",
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:fQNAKQ3IYiAC",
+      "citations": 2
+    },
+    {
       "title": "Toward ethical cybersecurity: AI-chatbot integration with SIEM technology for user consent management",
       "authors": "S Daly, TK Menghwar, MN Asghar",
       "publication": "2025 Cyber Research Conference-Ireland (Cyber-RCI), 1-8, 2025",
@@ -597,6 +605,14 @@
       "citations": 2
     },
     {
+      "title": "Analyzing the impact of COVID-19 on flight cancellation using machine learning and deep learning algorithms for a highly unbalanced dataset",
+      "authors": "Z Mohammed, M Asghar, N Kanwal",
+      "publication": "2021 International Conference on Electrical, Computer and Energy …, 2021",
+      "year": "2021",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:4TOpqqG69KYC",
+      "citations": 2
+    },
+    {
       "title": "Automated detection of early tropical cyclones formation in satellite images",
       "authors": "IS Bajwa",
       "publication": "Pakistan Journal of Science 69 (4), 2017",
@@ -618,14 +634,6 @@
       "publication": "Journal of Cyber Security Technology 10 (1), 2703065, 2026",
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:4fKUyHm3Qg0C",
-      "citations": 1
-    },
-    {
-      "title": "Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Media Forensics",
-      "authors": "T Kumar, R Vavekanand, M Javed, S Kumari, SH Bhutto, E Curry, ...",
-      "publication": "Algorithms 19 (11), 942, 2026",
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:fQNAKQ3IYiAC",
       "citations": 1
     },
     {
@@ -666,14 +674,6 @@
       "publication": "2023 Cyber Research Conference-Ireland (Cyber-RCI), 1-8, 2023",
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:HoB7MX3m0LUC",
-      "citations": 1
-    },
-    {
-      "title": "Analyzing the impact of COVID-19 on flight cancellation using machine learning and deep learning algorithms for a highly unbalanced dataset",
-      "authors": "Z Mohammed, M Asghar, N Kanwal",
-      "publication": "2021 International Conference on Electrical, Computer and Energy …, 2021",
-      "year": "2021",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lw6LYlgAAAAJ&pagesize=100&citation_for_view=lw6LYlgAAAAJ:4TOpqqG69KYC",
       "citations": 1
     },
     {
